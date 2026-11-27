@@ -17,21 +17,15 @@ I've been playing different games since I was a kid and games have been my best 
       <div style="display: flex; align-items: center;">
         <div>
           <img src="https://cdn.hackr.io/uploads/topics_svg/1515163329FBBk5SGRAt.svg" alt="SVG icon" style="width: 50px; height: 47px; margin-right: 0px; margin-bottom: 0px;" />
-          <img src="https://skillicons.dev/icons?i=c" />
-          <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++ icon" style="width: 80px; height: 50px; margin-right: 0px; margin-bottom: 0px;" />
-          <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" style="width: 80px; height: 50px; margin-right: 0px; margin-bottom: 0px;" />
+          <img src="https://skillicons.dev/icons?i=c,cpp,cs" />
         </div>
       </div>
     </td>
   </tr>
   <tr>
-    <td><strong>FrontEnd</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,svelte" /></td>
-  </tr>
-  <tr>
     <td><strong>Game Engine</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=unity,godot,unreal" />
+      <img src="https://skillicons.dev/icons?i=unity,godot" />
       <img src="https://raw.githubusercontent.com/maldron0309/maldron0309/main/assets/sourceIcon.png" width="48" height="48" alt="source engine" />
     </td>
   </tr>
@@ -44,17 +38,4 @@ I've been playing different games since I was a kid and games have been my best 
 
 ### 🌱 I’m currently learning
 - Languages: C/C++, C#, Python, Rust, Assembly
-- Topics: Game Math, Game Physics, raylib,
-
-### 🌍 Open Source Contributions
-- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) 
-- [0xAX/asm](https://github.com/0xAX/asm)   [Korea fork](https://github.com/maldron0309/asm/tree/korean)
-
-
-
-![Solvedac](https://solvedac-readme-stats.vercel.app/api?handle=mirahavel&v=1&streak=true)
-
-
-
-
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=mirahavel)](https://solved.ac/mirahavel)​
+- Topics: Game Math, Game Physics, raylib
